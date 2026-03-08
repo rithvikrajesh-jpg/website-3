@@ -1,0 +1,33 @@
+#soical-media{
+    background-color: greenyellow;
+}
+
+.m-heading{
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+.media_link{
+    border: 2px solid brown;
+    border-radius: 4px;
+    padding: auto;
+    margin-right: 13px;
+    background: transparent;
+    text-align: left;
+}
+
+.row pt-5{
+    gap: 19px;
+}
+
+.media_link h3{
+    font-size: medium;
+    font-weight: 600;
+}
+
+.media_link i{
+    font-size: 29;
+}
+.media_link.bg-warning{
+    border: 2px solid red;
+}
